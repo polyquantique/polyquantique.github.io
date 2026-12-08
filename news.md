@@ -4,7 +4,10 @@ title: News
 permalink: /news/
 ---
 
-* 03-03-26 **Ari's** work on multi-headed cat preparation in collaboration with Olivier Landon-Cardinal [appears on the arxiv](https://arxiv.org/abs/2611.36388).
+
+* 01-12-26 **Nicolás'** work in collaboration with Ulysse and Varun from École normale supérieure on Exponentially-improved effective descriptions of physical bosonic systems [is accepted in PRX Quantum](https://doi.org/10.1103/l59l-fbgt).
+
+* 26-11-26 **Ari's** work on multi-headed cat preparation in collaboration with Olivier Landon-Cardinal [appears on the arxiv](https://arxiv.org/abs/2611.36388).
 
 * 12-08-26 **Marius'** paper in collaboration with Pierre-Emmanuel Emeriau from Quandela on gradients of quantum optical circuits appears in [Quantum Science and Technology](https://doi.org/10.1088/2058-9565/aebe63).
 
