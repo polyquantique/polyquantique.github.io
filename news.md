@@ -4,6 +4,7 @@ title: News
 permalink: /news/
 ---
 
+* 08-12-26 **Yanic**'s work in collaboration with Collins-san and Nagatsu-san from Kyoto on [centered random permutation matrices appears on the arXiv](https://arxiv.org/abs/2612.13224).
 
 * 01-12-26 **Nicolás'** work in collaboration with Ulysse and Varun from École normale supérieure on Exponentially-improved effective descriptions of physical bosonic systems [is accepted in PRX Quantum](https://doi.org/10.1103/l59l-fbgt).
 
